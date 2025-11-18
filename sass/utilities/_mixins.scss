@@ -1,0 +1,11 @@
+// Borde con margen superior
+@mixin borde($borde, $margen) {
+    border: $borde;
+    margin-top: $margen;
+}
+
+// imagen con ajuste y bordes redondeados
+@mixin imagen-generica {
+    object-fit: cover;
+    border-radius: 6px;
+}

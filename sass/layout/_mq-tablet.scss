@@ -1,0 +1,98 @@
+@import '../utilities/variables';
+
+/* Estilos para tablet */
+@media screen and (min-width: $breakpoint-tablet) {
+  header {
+    display: grid;
+  }
+
+  .logo {
+    width: 10%;
+  }
+
+  nav ul {
+    background-color: $color-bg;
+    margin: 0.5rem;
+    border-radius: 6px;
+  }
+
+  .info {
+    display: block;
+    text-align: center;
+    margin-bottom: -1rem;
+  }
+
+  .parrafo-info{
+    color: $color-principal;
+  }
+
+  section{
+    h2,
+    h3 {
+      margin-left: 2rem;
+    }
+  }
+
+  .ocultar-en-mobile {
+    display: block;
+  }
+
+  .card-img-top {
+    width: 85%;
+    height: 85%;
+  }
+
+  .carousel-control-prev {
+    left: -20px;
+  }
+
+  .carousel-control-next {
+    right: -20px;
+  }
+
+  #carousel-novedades,
+  #carousel-recomendados {
+    margin: 0 auto;
+    padding: 0 20px;
+    max-width: 1000px;
+  }
+
+  main {
+    background-color: $color-bg;
+    color: $color-principal;
+  }
+
+  .titulo-genero {
+    text-align: center;
+    background-color: $color-principal;
+    color: $color-detalles;
+    margin: 0;
+  }
+
+  .genero {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+    padding: 20px;
+  }
+
+  .libro {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+  }
+
+  .parrafo-libro {
+    color: black;
+  }
+
+  .imagen-genero {
+    width: 100px;
+    height: auto;
+  }
+
+  .lista-autores {
+    margin-top: 1rem;
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

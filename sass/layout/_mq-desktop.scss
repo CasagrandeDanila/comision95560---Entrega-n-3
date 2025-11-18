@@ -1,0 +1,107 @@
+@use '../utilities/variables' as *;
+
+@media screen and (min-width: $breakpoint-desktop) {
+    header {
+        display: grid;
+    }
+
+    .logo {
+        width: 10%;
+    }
+
+    nav ul {
+        background-color: $color-bg;
+        margin: 0.5rem;
+        border-radius: 6px;
+    }
+
+    .info {
+        display: block;
+        text-align: center;
+        margin-bottom: -1rem;
+    }
+
+    section h2, section h3 {
+        margin-left: 10rem;
+    }
+
+    .ocultar-en-mobile {
+        display: block;
+    }
+
+    .card-img-top {
+        width: 85%;
+        height: 85%;
+    }
+
+    .carousel-control-prev {
+        left: -20px;
+    }
+
+    .carousel-control-next {
+        right: -20px;
+    }
+
+    #carousel-novedades,
+    #carousel-recomendados {
+        margin: 0 auto;
+        padding: 0 20px;
+        max-width: 1000px;
+    }
+
+    .footer {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .pie-de-pagina {
+        margin: 0;
+    }
+
+    .grupo-redes {
+        display: flex;
+        gap: 10px;
+    }
+
+    .redes {
+        width: 30px;
+        height: 30px;
+    }
+    // genero.html
+    main {
+        background-color: $color-bg;
+        color: $color-principal;
+    }
+
+    .titulo-genero {
+        text-align: center;
+        background-color: $color-principal;
+        color: $color-detalles;
+        margin: 0 0.5rem;
+        border-radius: 6px;
+    }
+
+    .genero {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1rem;
+        padding: 20px;
+    }
+
+    .libro {
+        display: flex;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .imagen-genero {
+        width: 100px;
+        height: auto;
+    }
+
+    //autores.html 
+    .lista-autores {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
